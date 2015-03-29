@@ -1,12 +1,10 @@
-# Description of GWTPhotoAlbum
-
-## What is GWTPhotoAlbum?
+# What is GWTPhotoAlbum?
 
 GWTPhotoAlbum is a free (Apache 2.0 License) AJAX library for an online 
 photo gallery and slide show. 
 
 
-## Features
+# Features
 
 1. Uses the full browser window size, i.e. automatic resizing of images depending on screen size and connection speed.
 
@@ -33,7 +31,7 @@ photo gallery and slide show.
 
  
       
-## How to start from here
+# How to start from here
 
 First, you may want to look at an example to see what it looks like:
 
@@ -57,7 +55,7 @@ The python imaging library PIL (http://www.pythonware.com/products/pil/)
 The pyexiv2 library (http://tilloy.net/dev/pyexiv2/)
       
 
-## How to use the sources
+# How to use the sources
 
 If you want to use GWTPhotoAlbum in your own AJAX projects, you can browse
 the source code in the "src/de.eckhartarnold.client" directory. Also, you may
@@ -69,7 +67,7 @@ I am planning to write some more comprehensive documentation, describing
 the overall structure and design, soon.
 
 
-## How to join in
+# How to join in
 
 You can always help me developing this program by writing me bug 
 reports or giving comments about what you like and what you do not like
